@@ -3,11 +3,14 @@ Make the guessing more challenging by the player's own accord, so they have time
 
 ## Group guess
 Something to make playing in a group more interesting. 
+
 Multiple players， first pressed to answer? (Yjs?)
 
 ## Api Authentication
+So it's more secure for the api
 
 ## A dynamic intro background, with some threashold-ed images of colleagues floating around
+Adds some eye-candies to the background
 
 ## Pimp up start-up stage
 
