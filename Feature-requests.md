@@ -1,9 +1,9 @@
 ## A personal favorite list
 Save cards to a personal list, and mix them into the current game (To help memorize difficult ones)
 
-## Type the names
+## Type the names ✅
 
-## Confusions should be from the same office, and less mixing of different genders
+## Confusions should be from the same office✅, and less mixing of different genders
 
 ## Show names after a click
 Make the guessing more challenging by the player's own accord, so they have time to recall before seeing the options
