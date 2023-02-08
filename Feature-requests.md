@@ -13,6 +13,8 @@ Something to make playing in a group more interesting.
 
 Multiple players， first pressed to answer? (Yjs?)
 
+## Google OAuth✅
+
 ## Api Authentication
 So it's more secure for the api
 
