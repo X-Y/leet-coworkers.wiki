@@ -5,7 +5,7 @@ Save cards to a personal list, and mix them into the current game (To help memor
 
 ## Confusions should be from the same office✅, and less mixing of different genders
 
-## Show names after a click
+## Show names after a click✅
 Make the guessing more challenging by the player's own accord, so they have time to recall before seeing the options
 
 ## Group guess
@@ -16,7 +16,7 @@ Multiple players， first pressed to answer? (Yjs?)
 ## Api Authentication
 So it's more secure for the api
 
-## A dynamic intro background, with some threashold-ed images of colleagues floating around
+## A dynamic intro background, with some threashold-ed images of colleagues floating around✅
 Adds some eye-candies to the background
 
 ## Pimp up start-up stage
